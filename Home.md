@@ -22,14 +22,14 @@ Adaptado do [original](https://github.com/allefrodrigo/gdd-template) para utiliz
     -   [Estrutura do Documento]()
     -   [Como Utilizar]()
     -   [Sumário]()
--   [1. Informações Gerais]()</br>
-    -   [1. Informações Gerais]()
-    -   [1.1. Título do Jogo]()
-    -   [1.2. Plataforma]()
-    -   [1.3. Gênero]()
-    -   [1.4. Público-Alvo]()
-    -   [1.5. Visão Geral do Jogo]()
--   [2. Mecânicas de Jogo]()</br>
+-   [1. Informações Gerais](https://github.com/SouzaDuda/MostraCultural2025/wiki/1.-Informa%C3%A7%C3%B5es-Gerais)</br>
+    -   [1. Informações Gerais](https://github.com/SouzaDuda/MostraCultural2025/wiki/1.-Informa%C3%A7%C3%B5es-Gerais#11-t%C3%ADtulo-do-jogo)
+    -   [1.1. Título do Jogo](https://github.com/SouzaDuda/MostraCultural2025/wiki/1.-Informa%C3%A7%C3%B5es-Gerais#11-t%C3%ADtulo-do-jogo)
+    -   [1.2. Plataforma](https://github.com/SouzaDuda/MostraCultural2025/wiki/1.-Informa%C3%A7%C3%B5es-Gerais#12-plataforma)
+    -   [1.3. Gênero](https://github.com/SouzaDuda/MostraCultural2025/wiki/1.-Informa%C3%A7%C3%B5es-Gerais#13-g%C3%AAnero)
+    -   [1.4. Público-Alvo](https://github.com/SouzaDuda/MostraCultural2025/wiki/1.-Informa%C3%A7%C3%B5es-Gerais#14-p%C3%BAblico-alvo)
+    -   [1.5. Visão Geral do Jogo](https://github.com/SouzaDuda/MostraCultural2025/wiki/1.-Informa%C3%A7%C3%B5es-Gerais#15-vis%C3%A3o-geral-do-jogo)
+-   [2. Mecânicas de Jogo](https://github.com/SouzaDuda/MostraCultural2025/wiki/2.-Mec%C3%A2nicas-de-Jogo)</br>
     -   [2.1. Regras Básicas]()
     -   [2.2. Controles]()
     -   [2.3. Objetivos e Metas]()
