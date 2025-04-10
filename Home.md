@@ -11,7 +11,7 @@ Adaptado do [original](https://github.com/allefrodrigo/gdd-template) para utiliz
 -   [2. Mecânicas de Jogo](https://github.com/SouzaDuda/MostraCultural2025/wiki/2.-Mec%C3%A2nicas-de-Jogo)</br>
     -   [2.1. Regras Básicas](https://github.com/SouzaDuda/MostraCultural2025/wiki/2.-Mec%C3%A2nicas-de-Jogo#21-regras-b%C3%A1sicas)
     -   [2.2. Controles](https://github.com/SouzaDuda/MostraCultural2025/wiki/2.-Mec%C3%A2nicas-de-Jogo#22-controles)
-    -   [2.3. Objetivos e Metas]()
+    -   [2.3. Objetivos e Metas](https://github.com/SouzaDuda/MostraCultural2025/wiki/2.-Mec%C3%A2nicas-de-Jogo#23-objetivos-e-metas)
 -   [3. Narrativa](https://github.com/SouzaDuda/MostraCultural2025/wiki/3.-Narrativa)</br>
     -   [3.1. História Principal](https://github.com/SouzaDuda/MostraCultural2025/wiki/3.-Narrativa#31-hist%C3%B3ria-principal)
     -   [3.2. Personagens](https://github.com/SouzaDuda/MostraCultural2025/wiki/3.-Narrativa#32-personagens)
