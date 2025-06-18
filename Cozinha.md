@@ -3,4 +3,4 @@
 <p>Sabrina Caetano: programação</p>
 <p>Vitória Colussi: Parte visual</p>
 <h3>Descrição da fase</h3>
-<p>A segunda fase do jogo se passa na cozinha criada na Unity. O jogador precisa pegar as poções ao logo da cozinha e colocá-las na panela para fazer uma poção.</p>
+<p>A segunda fase do jogo se passa na cozinha criada na Unity. O jogador precisa pegar as poções ao logo da cozinha e colocá-las na panela para fazer uma poção. Essa fase é inspirada no filme Estômago (2007), fazendo referência às cozinhas utilizadas pelo protagonista ao longo da narrativa.</p>
