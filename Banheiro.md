@@ -19,6 +19,51 @@ Susana Correia: Parte visual
 
 # Scripts
 ## MoverAzulejo
+```csharp
+Vector3 localMouse;
+public Transform azulejoSelecionado;
+[SerializeField] private Transform espaçoVazio;
+public GameObject azulejosColoridos;
+public bool[] ChecaPosicoes = new bool[4];
+
+void Update()
+{
+    Ray raioMouse = Camera.main.ScreenPointToRay(Input.mousePosition);
+
+    if (Input.GetMouseButton(0))
+    {
+        if (Physics.Raycast(raioMouse, out RaycastHit selecionaAzulejo) && selecionaAzulejo.collider.gameObject.CompareTag("Azulejo"))
+        {
+            
+            if (Vector3.Distance(espaçoVazio.position, selecionaAzulejo.collider.transform.position) < 0.5)
+            {
+                if (VerificarAzulejos())
+                {
+                    azulejosColoridos.SetActive(false);
+                }
+
+                azulejoSelecionado = selecionaAzulejo.collider.gameObject.transform;
+                Vector3 ultimoVazio = espaçoVazio.position;
+                espaçoVazio.position = azulejoSelecionado.position;
+                azulejoSelecionado.position = ultimoVazio;
+            }
+        }
+    }
+}
+
+bool VerificarAzulejos()
+{
+    for (int i = 0; i < ChecaPosicoes.Length; ++i)
+    {
+        if (ChecaPosicoes[i] == false)
+        { 
+            return false;
+        }
+    }
+    return true;
+}
+```
+
 <h3>Atributos:</h3>
 <ul>
 <li>azulejoSelecionado: guarda o componente Transform do objeto clicado pelo jogador para movê-lo</li>
@@ -40,6 +85,25 @@ Então, troca a posição do azulejo clicado com a dos espaço vago</li>
 </ul>
 
 ## ChecarPosicao
+```csharp
+    [SerializeField] Vector3 posicaoCorreta;
+    public bool estaPosicionado;
+    public MoverAzulejo moverAzulejo;
+    public int indexAzulejo;
+
+    void Update()
+    {
+        if (Vector3.Distance(transform.position, posicaoCorreta) < 0.8)
+        {
+
+            moverAzulejo.ChecaPosicoes[indexAzulejo] = true;
+        }
+        else
+        {
+            moverAzulejo.ChecaPosicoes[indexAzulejo] = false;
+        }
+    }
+```
 <h3>Atributos</h3>
 <ul>
 <li>posicaoCorreta: posição onde um dos azulejos deve estar</li>
@@ -52,6 +116,22 @@ Então, troca a posição do azulejo clicado com a dos espaço vago</li>
  Então, marca se o azulejo correspondente à esta instância está no lugar certo ou não.
 
 ## IniciaCutscene
+```csharp
+    public Animator camAnim;
+    public Animator azulejoAnim;
+    public GameObject jogadorControle;
+
+    void OnTriggerEnter(Collider other)
+    {
+        if (other.CompareTag("Player"))
+        {
+            camAnim.SetBool("iniciar", true);
+            jogadorControle.SetActive(false);
+            azulejoAnim.SetBool("cair", true);
+            Cursor.visible = true;
+            Cursor.lockState = CursorLockMode.Confined;
+        }
+```
 <h3>Atributos</h3>
 <ul>
 <li>camAnim: o controlador de animações da câmera do jogo</li>
