@@ -1,5 +1,5 @@
 <h3> Integrantes da Dupla e funções desempenhadas:</h3>
-Gabriel Galdí: Programação e mecânicas<br>
+Gabriel Gaudí: Programação e mecânicas<br>
 Susana Correia: Parte visual
 <br>
 
@@ -15,6 +15,4 @@ Susana Correia: Parte visual
 
 ![3](https://github.com/user-attachments/assets/7e02cc5f-9540-4418-bdf0-d9346d8602a4)<br>
 
-<h3> Link: </h3>
-
-[Link para o drive](https://drive.google.com/file/d/1GUFHVkBdXKVsK8D4_bc1yBQa2rpDP77T/view?usp=sharing)
+<h3>Link do drive: https://drive.google.com/drive/folders/1bviMnw-2XRVUGP_M4LbSvkFspD9A8uQy?usp=drive_link</h3>
