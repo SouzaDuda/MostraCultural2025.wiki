@@ -165,3 +165,8 @@ public class DebugNaTela : MonoBehaviour
 }
 
 ```
+
+## Vídeo
+
+https://github.com/user-attachments/assets/b1d25ec6-d97d-47cc-86b5-7d76ca088340
+
