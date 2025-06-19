@@ -7,7 +7,12 @@ Maria Eduarda da Silva Souza
 A cena é bem simples sendo composta por um plano verde, um castelo (para representar Harry Potter) e as casinhas ao redor desse castelo para representar que o jogador está em um tabuleiro. <br>
 O jogador andará nessas casinhas e toda vez que pressionar a tecla "R" um dado de 1 a 4 que represnta a quantidade de casas a serem percorridas pelo jogador. Essas casas podem conter uma tag "Fase" caso o jogador entre em contato com algum, toda vez que entrar em contato o player será teletransportado para a fase.<br>
 <br>
-**Asset utilizado** (somente para o básico do castelo): https://assetstore.unity.com/packages/3d/environments/dungeons/medieval-castle-pack-lite-51230
+**Asset utilizado** (somente para o básico do castelo): https://assetstore.unity.com/packages/3d/environments/dungeons/medieval-castle-pack-lite-51230 <br>
+**Link do jogo zipado:** https://drive.google.com/drive/folders/1JSBDSnRsi4ELECNPBrLGANHEPOtZZaF-?usp=sharin
+
+## Vídeo
+
+https://github.com/user-attachments/assets/b1d25ec6-d97d-47cc-86b5-7d76ca088340
 
 ## Códigos (comentados)
 
@@ -163,10 +168,3 @@ public class DebugNaTela : MonoBehaviour
         textoNaTela.text = log;
     }
 }
-
-```
-
-## Vídeo
-
-https://github.com/user-attachments/assets/b1d25ec6-d97d-47cc-86b5-7d76ca088340
-
