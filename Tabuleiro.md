@@ -131,3 +131,33 @@ public class PlayerMover : MonoBehaviour
 }
 
 ```
+
+DebugNaTela
+
+```csharp
+
+using UnityEngine;
+using TMPro; // necessário para usar o textmeshpro
+
+public class DebugNaTela : MonoBehaviour
+{
+    public TextMeshProUGUI textoNaTela; // campo no inspector para mostrar o texto na tela
+    string log = ""; // armazena a última mensagem de log
+
+    void OnEnable()
+    {
+        // quando o script é ativado, escuta mensagens de log
+        Application.logMessageReceived += (msg, stack, tipo) =>
+        {
+            log = msg; // guarda a última mensagem recebida
+        };
+    }
+
+    void Update()
+    {
+        // mostra a mensagem na tela a cada frame
+        textoNaTela.text = log;
+    }
+}
+
+```
