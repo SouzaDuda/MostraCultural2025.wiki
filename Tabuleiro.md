@@ -58,14 +58,14 @@ public class PlayerMover : MonoBehaviour
     public float speed = 5f; // velocidade do jogador
 
     private int posAtual = 0; // posição atual do jogador na rota
-    private bool estaAndando = false; // controla se o jogador está se movendo
+    private bool estaAndando = false; // controla e verifica se o jogador está se movendo
 
     void Start()
     {
         // se tiver posição salva, carrega ela e move o jogador até lá
         if (PlayerPrefs.HasKey("PosicaoSalva"))
         {
-            posAtual = PlayerPrefs.GetInt("PosicaoSalva");
+            posAtual = PlayerPrefs.GetInt("PosicaoSalva"); //armazena as "preferências" / posição do jogador
             transform.position = rota.pontosDaRota[posAtual].position;
         }
     }
@@ -78,7 +78,7 @@ public class PlayerMover : MonoBehaviour
             RolarDado();
         }
 
-        // tecla b para voltar ao início
+        // tecla b para voltar ao início do tabuleiro
         if (Input.GetKeyDown(KeyCode.B) && !estaAndando)
         {
             VoltarParaInicio();
@@ -89,7 +89,7 @@ public class PlayerMover : MonoBehaviour
     {
         if (estaAndando) return; // se já estiver andando, não faz nada
 
-        int valorDado = Random.Range(1, 5); // rola um dado de 4 lados
+        int valorDado = Random.Range(1, 5); // rola um dado de 4 lados de 1 a 4
         Debug.Log("Dado rolado: " + valorDado);
         StartCoroutine(Mover(valorDado)); // começa a mover o jogador
     }
@@ -126,10 +126,10 @@ public class PlayerMover : MonoBehaviour
             }
         }
 
-        estaAndando = false; // terminou de andar
+        estaAndando = false;
     }
 
-    void VoltarParaInicio() //só para checagem se consegue voltar
+    void VoltarParaInicio() //só para checagem se consegue voltar para poder gravar no começo certinho
     {
         // volta o jogador para a primeira posição
         posAtual = 0;
@@ -155,7 +155,7 @@ public class DebugNaTela : MonoBehaviour
 
     void OnEnable()
     {
-        // quando o script é ativado, escuta mensagens de log
+        // quando o script é ativado, pega as mensagens do log
         Application.logMessageReceived += (msg, stack, tipo) =>
         {
             log = msg; // guarda a última mensagem recebida
@@ -164,7 +164,7 @@ public class DebugNaTela : MonoBehaviour
 
     void Update()
     {
-        // mostra a mensagem na tela a cada frame
+        // mostra a mensagem na tela
         textoNaTela.text = log;
     }
 }
