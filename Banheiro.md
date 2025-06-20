@@ -8,7 +8,9 @@ Susana Correia: Parte visual
 <br>
 
 <h3>Vídeo Gameplay:</h3>
+
 [Vídeo Youtube](https://youtu.be/S8CohhnRh7U?si=USz1csnWAMbrtjKE)
+
 
 [Link do drive](https://drive.google.com/drive/folders/1bviMnw-2XRVUGP_M4LbSvkFspD9A8uQy?usp=drive_link)
 
