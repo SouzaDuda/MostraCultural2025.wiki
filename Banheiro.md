@@ -7,6 +7,11 @@ Susana Correia: Parte visual
 <p> Nessa cena, o player precisa mover algumas peças para que consiga completar a fase. Ao mover as peças e colocá-las todas nas posições corretas, o player terá concluído a fase.
 <br>
 
+<h3>Vídeo Gameplay:</h3>
+[Youtube](https://youtu.be/S8CohhnRh7U?si=USz1csnWAMbrtjKE)
+
+[Link do drive](https://drive.google.com/drive/folders/1bviMnw-2XRVUGP_M4LbSvkFspD9A8uQy?usp=drive_link)
+
 <h3> Imagens: </h3>
 
 ![1](https://github.com/user-attachments/assets/f7e07773-05b3-40e9-9b3c-b1f2c8396c53)<br>
@@ -15,7 +20,7 @@ Susana Correia: Parte visual
 
 ![3](https://github.com/user-attachments/assets/7e02cc5f-9540-4418-bdf0-d9346d8602a4)<br>
 
-[Link do drive](https://drive.google.com/drive/folders/1bviMnw-2XRVUGP_M4LbSvkFspD9A8uQy?usp=drive_link)
+
 
 # Scripts
 ## MoverAzulejo
